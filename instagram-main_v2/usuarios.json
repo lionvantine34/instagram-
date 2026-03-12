@@ -1,0 +1,12 @@
+{
+  "usuarios": [
+    {
+      "usuario": "omega",
+      "senha": "123456"
+    },
+    {
+      "usuario": "admin",
+      "senha": "admin123"
+    }
+  ]
+}
